@@ -1,0 +1,13 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f5f7fb; color:#111 }
+.container { max-width:950px; margin:24px auto; padding:12px }
+.card { background:white; padding:16px; border-radius:8px; box-shadow: 0 6px 18px rgba(20,20,40,0.06); margin-bottom:12px }
+label { display:block; margin:8px 0 }
+input, select { width:100%; padding:8px; margin-top:4px }
+button { margin-top:8px; padding:8px 12px; border-radius:6px; border:0; cursor:pointer }
+#ordersList li { padding:8px; border-bottom:1px solid #eee }
+.agentLog { margin-top:8px; min-height:80px; background:#fafafa; padding:8px; border-radius:6px; overflow:auto; max-height:160px; }
+.patternLog { margin-top:8px; min-height:120px; background:#111; color:#fff; padding:8px; border-radius:6px; font-family: monospace; font-size:13px; max-height:240px; overflow:auto; }
+#notifyBar { position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%); max-width: 90%; z-index: 1000; }
+.notify { background: #333; color: #fff; padding: 10px 20px; margin-top: 5px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); animation: fadein 0.2s, fadeout 0.3s 4.7s; }
+@keyframes fadein { from {opacity: 0;} to {opacity: 1;} }
+@keyframes fadeout { from {opacity: 1;} to {opacity: 0;} }
